@@ -31,7 +31,7 @@ services = [p for p in pages if p not in practices + company + articles + ["serv
 
 hub = rd("pages/reports.html")
 cat = json.load(open(os.path.join(ROOT, "private", "reports", "catalog.json"), encoding="utf-8"))
-NAMES = {"en": "English", "fr": "French", "ru": "Russian"}
+NAMES = {"en": "English", "fr": "French", "ru": "Russian", "ar": "Arabic"}
 SERIES = [("africa", "The Africa Series"), ("general", "Middle East and Mediterranean"), ("central-asia", "Central Asia")]
 langs = re.findall(r'<a href="/(?:(\w\w)/)?" hreflang="[^"]+" lang="[^"]+" data-lang="\w+"[^>]*>([^<]+)</a>', home)
 

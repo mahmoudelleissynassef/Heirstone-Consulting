@@ -635,5 +635,272 @@
     "title": "Дневной город"
    }
   }
+ },
+ "africa-certified-offices": {
+  "series": "africa",
+  "sector": "Certified Offices in African Cities",
+  "title": "Does green pay rent?",
+  "editions": {
+   "en": {
+    "file": "africa-certified-offices.pdf",
+    "pages": 31,
+    "sector": "Certified Offices in African Cities",
+    "title": "Does green pay rent?",
+    "download_name": "Heirstone Consulting Research - Certified Offices in African Cities - Does green pay rent.pdf"
+   },
+   "fr": {
+    "file": "africa-certified-offices.fr.pdf",
+    "pages": 31,
+    "sector": "Bureaux certifiés dans les villes africaines",
+    "title": "Le vert paie-t-il le loyer ?",
+    "download_name": "Heirstone Consulting Research - Bureaux certifiés dans les villes africaines - Le vert paie-t-il le loyer.pdf"
+   },
+   "ar": {
+    "file": "africa-certified-offices.ar.pdf",
+    "pages": 31,
+    "sector": "المكاتب المعتمدة بيئيًا في المدن الأفريقية",
+    "title": "هل يدفع الأخضر الإيجار؟",
+    "download_name": "Heirstone Consulting Research - المكاتب المعتمدة بيئيًا في المدن الأفريقية - هل يدفع الأخضر الإيجار.pdf"
+   }
+  }
+ },
+ "africa-franc-zone-malls": {
+  "series": "africa",
+  "sector": "Shopping Centres in the Franc Zone",
+  "title": "Where the next mall pays",
+  "editions": {
+   "en": {
+    "file": "africa-franc-zone-malls.pdf",
+    "pages": 32,
+    "sector": "Shopping Centres in the Franc Zone",
+    "title": "Where the next mall pays",
+    "download_name": "Heirstone Consulting Research - Shopping Centres in the Franc Zone - Where the next mall pays.pdf"
+   },
+   "fr": {
+    "file": "africa-franc-zone-malls.fr.pdf",
+    "pages": 32,
+    "sector": "Les centres commerciaux de la zone franc",
+    "title": "Où le prochain centre commercial sera rentable",
+    "download_name": "Heirstone Consulting Research - Les centres commerciaux de la zone franc - Où le prochain centre commercial sera rentable.pdf"
+   },
+   "ar": {
+    "file": "africa-franc-zone-malls.ar.pdf",
+    "pages": 32,
+    "sector": "المراكز التجارية في منطقة الفرنك",
+    "title": "أين يربح المركز التجاري القادم",
+    "download_name": "Heirstone Consulting Research - المراكز التجارية في منطقة الفرنك - أين يربح المركز التجاري القادم.pdf"
+   }
+  }
+ },
+ "africa-pharmacies-diagnostics": {
+  "series": "africa",
+  "sector": "Pharmacies and Diagnostics as Tenants",
+  "title": "The anchor in the white coat",
+  "editions": {
+   "en": {
+    "file": "africa-pharmacies-diagnostics.pdf",
+    "pages": 30,
+    "sector": "Pharmacies and Diagnostics as Tenants",
+    "title": "The anchor in the white coat",
+    "download_name": "Heirstone Consulting Research - Pharmacies and Diagnostics as Tenants - The anchor in the white coat.pdf"
+   },
+   "fr": {
+    "file": "africa-pharmacies-diagnostics.fr.pdf",
+    "pages": 30,
+    "sector": "Pharmacies et laboratoires, locataires des centres commerciaux",
+    "title": "La locomotive en blouse blanche",
+    "download_name": "Heirstone Consulting Research - Pharmacies et laboratoires, locataires des centres commerciaux - La locomotive en blouse blanche.pdf"
+   },
+   "ar": {
+    "file": "africa-pharmacies-diagnostics.ar.pdf",
+    "pages": 30,
+    "sector": "الصيدليات ومختبرات التشخيص كمستأجرين",
+    "title": "المستأجر الرئيسي بالمعطف الأبيض",
+    "download_name": "Heirstone Consulting Research - الصيدليات ومختبرات التشخيص كمستأجرين - المستأجر الرئيسي بالمعطف الأبيض.pdf"
+   }
+  }
+ },
+ "africa-tournament-hotels": {
+  "series": "africa",
+  "sector": "Hotels and Continental Tournaments",
+  "title": "A bed for every ticket",
+  "editions": {
+   "en": {
+    "file": "africa-tournament-hotels.pdf",
+    "pages": 30,
+    "sector": "Hotels and Continental Tournaments",
+    "title": "A bed for every ticket",
+    "download_name": "Heirstone Consulting Research - Hotels and Continental Tournaments - A bed for every ticket.pdf"
+   },
+   "fr": {
+    "file": "africa-tournament-hotels.fr.pdf",
+    "pages": 30,
+    "sector": "Hôtellerie et grandes compétitions continentales",
+    "title": "Un lit pour chaque billet",
+    "download_name": "Heirstone Consulting Research - Hôtellerie et grandes compétitions continentales - Un lit pour chaque billet.pdf"
+   },
+   "ar": {
+    "file": "africa-tournament-hotels.ar.pdf",
+    "pages": 30,
+    "sector": "الفنادق والبطولات القارية",
+    "title": "سرير لكل تذكرة",
+    "download_name": "Heirstone Consulting Research - الفنادق والبطولات القارية - سرير لكل تذكرة.pdf"
+   }
+  },
+  "_note": "EN cover prints the sector in spaced capitals (HOTELS AND CONTINENTAL TOURNAMENTS); title-cased to match existing EN catalog entries. FR cover: HÔTELLERIE ET GRANDES COMPÉTITIONS CONTINENTALES, sentence-cased like existing FR entries. AR cover: الفنادق والبطولات القارية."
+ },
+ "climate-insurance-coastal": {
+  "series": "general",
+  "sector": "Climate Insurance and Coastal Property",
+  "title": "Who insures the view?",
+  "editions": {
+   "en": {
+    "file": "climate-insurance-coastal.pdf",
+    "pages": 31,
+    "sector": "Climate Insurance and Coastal Property",
+    "title": "Who insures the view?",
+    "download_name": "Heirstone Consulting Research - Climate Insurance and Coastal Property - Who insures the view.pdf"
+   },
+   "fr": {
+    "file": "climate-insurance-coastal.fr.pdf",
+    "pages": 31,
+    "sector": "Assurance climatique et immobilier côtier",
+    "title": "Qui assure la vue sur mer ?",
+    "download_name": "Heirstone Consulting Research - Assurance climatique et immobilier côtier - Qui assure la vue sur mer.pdf"
+   },
+   "ar": {
+    "file": "climate-insurance-coastal.ar.pdf",
+    "pages": 31,
+    "sector": "تأمين المخاطر المناخية والعقارات الساحلية",
+    "title": "من يؤمّن الإطلالة؟",
+    "download_name": "Heirstone Consulting Research - تأمين المخاطر المناخية والعقارات الساحلية - من يؤمّن الإطلالة.pdf"
+   }
+  }
+ },
+ "egypt-middle-income-housing": {
+  "series": "general",
+  "sector": "Middle-Income Housing in Egypt",
+  "title": "The middle floor",
+  "editions": {
+   "en": {
+    "file": "egypt-middle-income-housing.pdf",
+    "pages": 30,
+    "sector": "Middle-Income Housing in Egypt",
+    "title": "The middle floor",
+    "download_name": "Heirstone Consulting Research - Middle-Income Housing in Egypt - The middle floor.pdf"
+   },
+   "ar": {
+    "file": "egypt-middle-income-housing.ar.pdf",
+    "pages": 30,
+    "sector": "إسكان متوسطي الدخل في مصر",
+    "title": "الطابق الأوسط",
+    "download_name": "Heirstone Consulting Research - إسكان متوسطي الدخل في مصر - الطابق الأوسط.pdf"
+   }
+  }
+ },
+ "entertainment-destinations": {
+  "series": "general",
+  "sector": "Entertainment Destinations and Real Estate",
+  "title": "The ride sells the room",
+  "editions": {
+   "en": {
+    "file": "entertainment-destinations.pdf",
+    "pages": 32,
+    "sector": "Entertainment Destinations and Real Estate",
+    "title": "The ride sells the room",
+    "download_name": "Heirstone Consulting Research - Entertainment Destinations and Real Estate - The ride sells the room.pdf"
+   },
+   "fr": {
+    "file": "entertainment-destinations.fr.pdf",
+    "pages": 32,
+    "sector": "Destinations de loisirs et immobilier",
+    "title": "Le manège vend la chambre",
+    "download_name": "Heirstone Consulting Research - Destinations de loisirs et immobilier - Le manège vend la chambre.pdf"
+   },
+   "ar": {
+    "file": "entertainment-destinations.ar.pdf",
+    "pages": 32,
+    "sector": "وجهات الترفيه والعقارات",
+    "title": "اللعبة تبيع الغرفة",
+    "download_name": "Heirstone Consulting Research - وجهات الترفيه والعقارات - اللعبة تبيع الغرفة.pdf"
+   }
+  }
+ },
+ "film-studios": {
+  "series": "general",
+  "sector": "Film Studios as Real Estate",
+  "title": "The backlot by the sea",
+  "editions": {
+   "en": {
+    "file": "film-studios.pdf",
+    "pages": 31,
+    "sector": "Film Studios as Real Estate",
+    "title": "The backlot by the sea",
+    "download_name": "Heirstone Consulting Research - Film Studios as Real Estate - The backlot by the sea.pdf"
+   },
+   "fr": {
+    "file": "film-studios.fr.pdf",
+    "pages": 31,
+    "sector": "Les studios de cinéma, actifs immobiliers",
+    "title": "Le plateau au bord de la mer",
+    "download_name": "Heirstone Consulting Research - Les studios de cinéma, actifs immobiliers - Le plateau au bord de la mer.pdf"
+   },
+   "ar": {
+    "file": "film-studios.ar.pdf",
+    "pages": 31,
+    "sector": "استوديوهات الإنتاج السينمائي كأصول عقارية",
+    "title": "استوديو على البحر",
+    "download_name": "Heirstone Consulting Research - استوديوهات الإنتاج السينمائي كأصول عقارية - استوديو على البحر.pdf"
+   }
+  }
+ },
+ "mountain-resorts-gulf": {
+  "series": "central-asia",
+  "sector": "Mountain Resorts and Gulf Demand",
+  "title": "Selling snow to the Gulf",
+  "editions": {
+   "en": {
+    "file": "mountain-resorts-gulf.pdf",
+    "pages": 32,
+    "sector": "Mountain Resorts and Gulf Demand",
+    "title": "Selling snow to the Gulf",
+    "download_name": "Heirstone Consulting Research - Mountain Resorts and Gulf Demand - Selling snow to the Gulf.pdf"
+   },
+   "fr": {
+    "file": "mountain-resorts-gulf.fr.pdf",
+    "pages": 32,
+    "sector": "Stations de montagne et demande du Golfe",
+    "title": "Vendre la neige au Golfe",
+    "download_name": "Heirstone Consulting Research - Stations de montagne et demande du Golfe - Vendre la neige au Golfe.pdf"
+   },
+   "ar": {
+    "file": "mountain-resorts-gulf.ar.pdf",
+    "pages": 32,
+    "sector": "منتجعات الجبال والطلب الخليجي",
+    "title": "بيع الثلج للخليج",
+    "download_name": "Heirstone Consulting Research - منتجعات الجبال والطلب الخليجي - بيع الثلج للخليج.pdf"
+   }
+  }
+ },
+ "real-estate-prices-methods": {
+  "series": "general",
+  "sector": "Real Estate Prices and Research Methods",
+  "title": "The price behind the price",
+  "editions": {
+   "en": {
+    "file": "real-estate-prices-methods.pdf",
+    "pages": 31,
+    "sector": "Real Estate Prices and Research Methods",
+    "title": "The price behind the price",
+    "download_name": "Heirstone Consulting Research - Real Estate Prices and Research Methods - The price behind the price.pdf"
+   },
+   "ar": {
+    "file": "real-estate-prices-methods.ar.pdf",
+    "pages": 31,
+    "sector": "أسعار العقارات ومنهجيات البحث",
+    "title": "السعر وراء السعر",
+    "download_name": "Heirstone Consulting Research - أسعار العقارات ومنهجيات البحث - السعر وراء السعر.pdf"
+   }
+  }
  }
 }
